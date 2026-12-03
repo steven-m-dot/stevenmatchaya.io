@@ -5,6 +5,7 @@ This folder is a complete static website — no build step, no framework require
 Files:
 - `index.html` — the page
 - `styles.css` — the styling
+- `profile.jpg` — your portrait photo (web-optimized)
 - `.nojekyll` — tells GitHub Pages to serve the files directly (skip Jekyll)
 - `DEPLOY.md` — these instructions
 
@@ -17,7 +18,7 @@ Publishes at **https://steven-m-dot.github.io**
 3. Set visibility to **Public**
 4. Click **Create repository**
 5. On the new repo page, click **Add file → Upload files**
-6. Upload `index.html`, `styles.css` and `.nojekyll` (the `.nojekyll` file may be hidden — you can also create it later via **Add file → Create new file**, name it `.nojekyll`, leave it empty, and commit)
+6. Upload `index.html`, `styles.css`, `profile.jpg` and `.nojekyll` (the `.nojekyll` file may be hidden — you can also create it later via **Add file → Create new file**, name it `.nojekyll`, leave it empty, and commit)
 7. Click **Commit changes**
 8. Go to **Settings → Pages**
 9. Under **Build and deployment → Source**, choose **Deploy from a branch**
